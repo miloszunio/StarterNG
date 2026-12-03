@@ -237,7 +237,7 @@ public sealed class StartSimulation
         return relative.StartsWith("..", StringComparison.Ordinal) || Path.IsPathRooted(relative) ? SafeModeSettingsPath : relative;
     }
 
-    private static string LauncherName() =>
+    public static string LauncherName() =>
         $"starterng/{typeof(StartSimulation).Assembly.GetName().Version?.ToString(3) ?? "?"}";
 
     /// <summary>

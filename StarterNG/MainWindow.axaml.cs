@@ -116,6 +116,7 @@ public partial class MainWindow : Window
             _openedUtc = DateTime.UtcNow;
             UpdateStartButton();
             FollowLastRun();
+            _ = OfferCrashReportsAtStartAsync();
         };
         Activated += (_, _) =>
         {
@@ -880,6 +881,7 @@ public partial class MainWindow : Window
                                           dump is null ? MessageBoxButtons.Ok : MessageBoxButtons.YesNo);
         if (open && dump is not null && Path.GetDirectoryName(Path.GetFullPath(dump)) is { } folder)
             AppServices.Current.Processes.OpenInShell(folder);
+        await OfferCrashReportAsync(dump);
     }
 
     // The window is activated again as the question closes, before the answer is in.

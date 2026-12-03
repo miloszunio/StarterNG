@@ -323,6 +323,15 @@
     <String key="SafeModeReport">To kolejne nieudane uruchomienie. Zgłoś błąd, podając ID crasha - pomoże to znaleźć przyczynę.</String>
     <String key="SafeModeStart">Uruchom w trybie awaryjnym</String>
     <String key="SafeModeNormal">Uruchom normalnie</String>
+    <String key="CrashReports">Raporty awarii</String>
+    <String key="CrashReportsDesc">Czy raport awarii trafia do twórców MaSzyny. Zawiera wersje, kartę graficzną i jej sterownik, to, co symulator robił, koniec jego logu i mały zrzut, bez Twojego imienia, Twoich plików i nazwy komputera.</String>
+    <String key="CrashReportsAsk">Pytaj po awarii</String>
+    <String key="CrashReportsAlways">Zawsze wysyłaj</String>
+    <String key="CrashReportsNever">Nigdy nie wysyłaj</String>
+    <String key="CrashSendTitle">Wysłać raport awarii?</String>
+    <String key="CrashSendQuestion">Symulator zostawił raport awarii: {0}.&#10;&#10;Wysłać go twórcom MaSzyny? Zawiera wersje symulatora i systemu, kartę graficzną i jej sterownik, to, co symulator robił, koniec jego logu i mały zrzut awarii. Twoje imię, Twoje pliki i nazwa komputera są usuwane. Raport i tak zostaje w {1}.&#10;&#10;W ustawieniach (Starter) można wysyłać raporty zawsze albo nigdy.</String>
+    <String key="CrashSendYes">Wyślij</String>
+    <String key="CrashSendNo">Nie wysyłaj</String>
     <String key="TabInfo">Informacje</String>
     <String key="SettingsFileChangedTitle">Ustawienia</String>
     <String key="SettingsFileChanged">Plik eu07.ini został zmieniony poza starterem. Wczytać ponownie?</String>

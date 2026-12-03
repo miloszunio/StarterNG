@@ -525,6 +525,7 @@ public partial class Settings : UserControl, ISettingsCapture
         AutoExpandTreeCb.IsChecked = s.AutoExpandSceneryTree;
         UpdateAdvancedModeButton();
         ReadyOverrideCb.SelectedIndex = (int)s.ReadyOverride;
+        CrashReportsCb.SelectedIndex = (int)s.CrashReports;
 
         CompressTexCb.IsChecked = s.CompressTextures;
         ScaleSpecularsCb.IsChecked = s.ScaleSpeculars;
@@ -984,6 +985,7 @@ public partial class Settings : UserControl, ISettingsCapture
         s.AutoExpandSceneryTree = IsChecked(AutoExpandTreeCb);
         if (!ShowsFileValue(ReadyOverrideCb))
             s.ReadyOverride = (ConsistReadyOverride)Math.Clamp(ReadyOverrideCb.SelectedIndex, 0, 2);
+        s.CrashReports = (CrashReportConsent)Math.Clamp(CrashReportsCb.SelectedIndex, 0, 2);
 
         s.CompressTextures = IsChecked(CompressTexCb);
         s.ScaleSpeculars = IsChecked(ScaleSpecularsCb);
