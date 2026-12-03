@@ -79,6 +79,9 @@ public sealed class AppServices
                                               new WineConfigLink(files, environment, settingsPaths, log), Tapes);
         Aftermath = new SimulatorAftermath(files, paths, log);
         LaunchGuard = new LaunchGuard(files, paths, log, ProcessRuns);
+        InstallId = new InstallId(files, paths, log);
+        CrashReports = new CrashReportOutbox(files, paths, clock, log, CrashReportScrubber.ForThisComputer(), InstallId.Get,
+                                             StartSimulation.LauncherName());
         SaveTrainset = new SaveSceneryTrainset(files, log);
     }
 
@@ -160,6 +163,25 @@ public sealed class AppServices
 
     /// <summary>The starts that never got to their first frame, and the safe mode offered after them.</summary>
     public LaunchGuard LaunchGuard { get; }
+
+    public InstallId InstallId { get; }
+
+    /// <summary>The crash reports on their way to the server, once the player says so.</summary>
+    public CrashReportOutbox CrashReports { get; }
+
+    private static readonly Lazy<System.Net.Http.HttpClient> Http = new(() => new System.Net.Http.HttpClient());
+
+    /// <summary>
+    /// Where crash reports go: EU07_CRASH_SERVER, or the server of the settings; null while there is none, and then
+    /// nothing is offered or sent.
+    /// </summary>
+    public ICrashTransport? CrashTransport() => CrashServer() is { } server ? new IngestTransport(Http.Value, server) : null;
+
+    /// <summary>Whether a crash server is set: without one the starter neither asks about reports nor offers the setting.</summary>
+    public bool HasCrashServer => CrashServer() is not null;
+
+    private Uri? CrashServer() =>
+        IngestTransport.ServerOf(Environment.GetVariable("EU07_CRASH_SERVER")) ?? IngestTransport.ServerOf(Settings.CrashServer);
 
     private static bool ProcessRuns(int processId)
     {
