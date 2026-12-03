@@ -323,6 +323,15 @@
     <String key="SafeModeReport">Toto je další neúspěšné spuštění. Nahlaste chybu s ID pádu - pomůže to najít příčinu.</String>
     <String key="SafeModeStart">Spustit v nouzovém režimu</String>
     <String key="SafeModeNormal">Spustit normálně</String>
+    <String key="CrashReports">Hlášení o pádech</String>
+    <String key="CrashReportsDesc">Zda hlášení o pádu jde vývojářům MaSzyny. Obsahuje verze, grafickou kartu a její ovladač, co simulátor dělal, konec jeho logu a malý výpis, bez vašeho jména, vašich souborů a názvu počítače.</String>
+    <String key="CrashReportsAsk">Ptát se po pádu</String>
+    <String key="CrashReportsAlways">Vždy odeslat</String>
+    <String key="CrashReportsNever">Nikdy neodesílat</String>
+    <String key="CrashSendTitle">Odeslat hlášení o pádu?</String>
+    <String key="CrashSendQuestion">Simulátor zanechal hlášení o pádu: {0}.&#10;&#10;Odeslat ho vývojářům MaSzyny? Obsahuje verze simulátoru a systému, grafickou kartu a její ovladač, co simulátor dělal, konec jeho logu a malý výpis pádu. Vaše jméno, vaše soubory a název počítače jsou odstraněny. Hlášení v každém případě zůstává v {1}.&#10;&#10;V nastavení (Starter) lze hlášení odesílat vždy nebo nikdy.</String>
+    <String key="CrashSendYes">Odeslat</String>
+    <String key="CrashSendNo">Neodesílat</String>
     <String key="TabInfo">Informace</String>
     <String key="SettingsFileChangedTitle">Nastavení</String>
     <String key="SettingsFileChanged">Soubor eu07.ini byl změněn mimo starter. Načíst jej znovu?</String>

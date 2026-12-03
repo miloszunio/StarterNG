@@ -323,6 +323,15 @@
     <String key="SafeModeReport">Это очередной неудачный запуск. Сообщите об ошибке с ID сбоя - это поможет найти причину.</String>
     <String key="SafeModeStart">Запустить в безопасном режиме</String>
     <String key="SafeModeNormal">Запустить обычно</String>
+    <String key="CrashReports">Отчёты о сбоях</String>
+    <String key="CrashReportsDesc">Отправлять ли отчёт о сбое разработчикам MaSzyna. В нём версии, видеокарта и её драйвер, что делал симулятор, конец его журнала и небольшой дамп, без вашего имени, ваших файлов и имени компьютера.</String>
+    <String key="CrashReportsAsk">Спрашивать после сбоя</String>
+    <String key="CrashReportsAlways">Всегда отправлять</String>
+    <String key="CrashReportsNever">Никогда не отправлять</String>
+    <String key="CrashSendTitle">Отправить отчёт о сбое?</String>
+    <String key="CrashSendQuestion">Симулятор оставил отчёт о сбое: {0}.&#10;&#10;Отправить его разработчикам MaSzyna? В нём версии симулятора и системы, видеокарта и её драйвер, что делал симулятор, конец его журнала и небольшой дамп сбоя. Ваше имя, ваши файлы и имя компьютера удаляются. Отчёт в любом случае остаётся в {1}.&#10;&#10;В настройках (Starter) можно отправлять отчёты всегда или никогда.</String>
+    <String key="CrashSendYes">Отправить</String>
+    <String key="CrashSendNo">Не отправлять</String>
     <String key="TabInfo">Информация</String>
     <String key="SettingsFileChangedTitle">Настройки</String>
     <String key="SettingsFileChanged">Файл eu07.ini изменён вне стартера. Загрузить заново?</String>
